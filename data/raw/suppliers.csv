@@ -1,0 +1,33 @@
+﻿supplier_id,supplier_name,country_code,city,region_id,contact_email,lead_time_days,on_time_delivery_pct,defect_rate_pct,last_review_date,active_flag
+SUP-001,Nordic Foods 1,DE,București,REG-01,contact1@supplier1.ro,2,0.981,0.034,2025-03-03,1
+SUP-002,Carpathia Distribution 2,RO,Otopeni,REG-01,contact2@supplier2.ro,3,0.862,0.038,2025-12-14,1
+SUP-003,Danube Imports 3,RO,Brașov,REG-02,contact3@supplier3.ro,4,0.905,0.013,2025-09-23,1
+SUP-004,Transilvania Goods 4,RO,Sibiu,REG-02,contact4@supplier4.ro,5,0.841,0.012,2025-02-10,1
+SUP-005,Urban Supply 5,RO,Iași,REG-03,contact5@supplier5.ro,6,0.956,0.021,2025-08-17,1
+SUP-006,Green Orchard 6,RO,Bacău,REG-03,contact6@supplier6.ro,7,0.896,0.003,2025-06-01,1
+SUP-007,Prime Electronics 7,RO,Cluj-Napoca,REG-04,contact-at-supplier.ro,8,0.965,0.037,2025-07-15,1
+SUP-008,Casa Retail 8,DE,Oradea,REG-04,contact8@supplier8.ro,9,0.984,0.01,2025-03-14,1
+SUP-009,Baltic Trade 9,RO,Constanța,REG-05,contact9@supplier9.ro,10,0.822,0.037,2025-09-20,1
+SUP-010,EuroStock 10,PL,Galați,REG-05,contact10@supplier10.ro,11,0.842,0.026,2025-08-11,1
+SUP-011,Nordic Foods 11,RO,Ploiești,REG-06,contact11@supplier11.ro,12,0.867,0.023,2025-12-17,1
+SUP-012,Carpathia Distribution 12,RO,Pitești,REG-06,contact12@supplier12.ro,13,0.973,0.005,2025-02-23,1
+SUP-013,Danube Imports 13,RO,Craiova,REG-07,contact13@supplier13.ro,14,0.975,0.006,2025-04-17,1
+SUP-014,Transilvania Goods 14,RO,Drobeta-Turnu Severin,REG-07,contact14@supplier14.ro,15,0.969,0.004,2025-04-26,1
+SUP-015,Urban Supply 15,DE,Timișoara,REG-08,contact15@supplier15.ro,16,0.889,0.014,2025-01-27,1
+SUP-016,Green Orchard 16,RO,Arad,REG-08,contact16@supplier16.ro,17,0.841,0.015,2025-06-15,1
+SUP-017,Prime Electronics 17,RO,București,REG-01,contact17@supplier17.ro,18,0.897,0.015,2025-04-21,1
+SUP-018,Casa Retail 18,RO,Otopeni,REG-01,contact18@supplier18.ro,19,0.821,0.009,2025-06-16,1
+SUP-019,Baltic Trade 19,PL,Brașov,REG-02,contact19@supplier19.ro,20,0.915,0.019,2025-06-28,1
+SUP-020,EuroStock 20,RO,Sibiu,REG-02,contact20@supplier20.ro,2,0.971,0.038,2023-09-15,1
+SUP-021,Nordic Foods 21,RO,Iași,REG-03,contact21@supplier21.ro,3,0.847,0.014,2025-02-18,1
+SUP-022,Carpathia Distribution 22,DE,Bacău,REG-03,contact22@supplier22.ro,4,0.898,0.019,2025-06-23,1
+SUP-023,Danube Imports 23,RO,Cluj-Napoca,REG-04,contact23@supplier23.ro,5,0.868,0.036,2025-12-05,1
+SUP-024,Transilvania Goods 24,RO,Oradea,REG-04,contact24@supplier24.ro,6,0.9,0.031,2025-08-28,1
+SUP-025,Urban Supply 25,RO,Constanța,REG-05,contact25@supplier25.ro,7,0.931,0.004,2025-02-28,1
+SUP-026,Green Orchard 26,RO,Galați,REG-05,contact26@supplier26.ro,8,0.891,0.015,2025-10-20,1
+SUP-027,Prime Electronics 27,RO,Ploiești,REG-06,contact27@supplier27.ro,9,0.965,0.004,2025-03-23,1
+SUP-028,Casa Retail 28,PL,Pitești,REG-06,contact28@supplier28.ro,10,0.88,0.035,2025-11-09,1
+SUP-029,Baltic Trade 29,DE,Craiova,REG-07,contact29@supplier29.ro,11,0.921,0.03,2025-08-17,1
+SUP-030,EuroStock 30,RO,Drobeta-Turnu Severin,REG-07,contact30@supplier30.ro,12,0.867,0.037,2025-07-21,1
+SUP-031,Nordic Foods 31,RO,Timișoara,REG-08,contact31@supplier31.ro,13,0.94,0.017,2025-12-23,1
+SUP-032,Carpathia Distribution 32,RO,Arad,REG-08,contact32@supplier32.ro,14,0.948,0.014,2025-12-04,1

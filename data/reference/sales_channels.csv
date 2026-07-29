@@ -1,0 +1,5 @@
+﻿channel_id,channel_name,channel_group,active_flag
+CH-01,Store,Offline,1
+CH-02,Online,Digital,1
+CH-03,Click & Collect,Omnichannel,1
+CH-04,Marketplace,Digital,1

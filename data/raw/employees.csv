@@ -1,0 +1,145 @@
+﻿employee_id,first_name,last_name,store_id,department,job_title,hire_date,employment_type,monthly_salary_ron,performance_rating,active_flag
+EMP-0001,Alexandru,Marin,STR-001,Management,Store Manager,2017-07-01,Full-time,16757,2.8,1
+EMP-0002,Oana,Stan,STR-002,Management,Store Manager,2019-01-10,Full-time,14656,3.1,1
+EMP-0003,Cătălin,Dumitrescu,STR-003,Management,Store Manager,2020-03-07,Part-time,15733,4.8,1
+EMP-0004,Laura,Marin,STR-004,Management,Store Manager,2018-02-26,Full-time,16639,3.5,1
+EMP-0005,Alexandru,Dumitrescu,STR-005,Management,Store Manager,2023-11-02,Full-time,15064,4.5,1
+EMP-0006,Bogdan,Ionescu,STR-006,Management,Store Manager,2018-05-19,Full-time,14699,3.2,1
+EMP-0007,Mihai,Popescu,STR-007,Management,Store Manager,2023-11-02,Part-time,15432,4.3,1
+EMP-0008,Ana,Munteanu,STR-008,Management,Store Manager,2017-02-20,Full-time,15664,3.5,1
+EMP-0009,Ana,Stan,STR-009,Management,Store Manager,2023-11-02,Full-time,15799,4.7,1
+EMP-0010,Laura,Ionescu,STR-010,Management,Store Manager,2023-11-04,Full-time,16822,2.9,1
+EMP-0011,Radu,Stoica,STR-011,Management,Store Manager,2021-03-20,Full-time,15413,4.7,1
+EMP-0012,Cătălin,Marin,STR-012,Management,Store Manager,2017-01-13,Part-time,14905,3.3,1
+EMP-0013,Elena,Munteanu,STR-013,Management,Store Manager,2018-12-12,Full-time,15311,3.7,1
+EMP-0014,Elena,Dinu,STR-014,Management,Store Manager,2017-02-26,Full-time,16611,3.6,1
+EMP-0015,Ioana,Stoica,STR-015,Management,Store Manager,2023-11-06,Full-time,15046,4.7,1
+EMP-0016,Oana,Radu,STR-016,Management,Store Manager,2023-04-07,Full-time,16296,5.0,1
+EMP-0017,Oana,Munteanu,STR-017,Management,Store Manager,2021-07-15,Full-time,16344,3.1,1
+EMP-0018,Diana,Radu,STR-018,Management,Store Manager,2018-09-14,Full-time,16901,3.5,1
+EMP-0019,Elena,Dumitrescu,STR-001,Inventory,Customer Advisor,2018-10-12,Full-time,5155,3.9,1
+EMP-0020,Cătălin,Radu,STR-002,Customer Service,Cashier,2018-08-20,Full-time,9124,3.2,1
+EMP-0021,Alexandru,Munteanu,STR-003,Operations,Inventory Specialist,2020-09-21,Full-time,5719,4.4,1
+EMP-0022,Ana,Radu,STR-004,Management,Inventory Specialist,2021-06-22,Full-time,7399,4.7,1
+EMP-0023,Bogdan,Stan,STR-005,Operations,Sales Associate,2018-10-24,Full-time,6957,2.9,1
+EMP-0024,Alexandru,Dumitrescu,STR-006,Customer Service,Cashier,2019-06-25,Full-time,9438,4.8,1
+EMP-0025,Laura,Gheorghe,STR-007,Operations,Cashier,2023-11-02,Full-time,9175,3.9,1
+EMP-0026,Elena,Matei,STR-008,Management,Cashier,2022-02-21,Full-time,6587,3.9,1
+EMP-0027,Mihai,Munteanu,STR-009,Customer Service,Cashier,2023-11-03,Full-time,5997,4.4,1
+EMP-0028,Radu,Dumitrescu,STR-010,Sales,Inventory Specialist,2018-10-20,Full-time,9776,3.4,1
+EMP-0029,Diana,Gheorghe,STR-011,Operations,Inventory Specialist,2020-03-25,Full-time,7356,3.2,1
+EMP-0030,Ștefan,Radu,STR-012,Operations,Inventory Specialist,2023-10-20,Full-time,6016,3.0,1
+EMP-0031,Ioana,Matei,STR-013,Sales,Sales Associate,2020-11-04,Full-time,9615,4.9,1
+EMP-0032,Cristina,Radu,STR-014,Inventory,Customer Advisor,2023-05-21,Full-time,7979,4.9,1
+EMP-0033,Ana,Stoica,STR-015,Operations,Customer Advisor,2023-11-02,Full-time,6948,3.1,1
+EMP-0034,Maria,Stoica,STR-016,Customer Service,Customer Advisor,2019-02-08,Full-time,9330,4.0,1
+EMP-0035,Mihai,Radu,STR-017,Operations,Cashier,2021-04-21,Full-time,7736,4.7,1
+EMP-0036,Elena,Stoica,STR-018,Operations,Customer Advisor,2022-01-05,Full-time,8154,4.4,1
+EMP-0037,Diana,Dumitrescu,STR-001,Inventory,Cashier,2023-11-03,Part-time,4749,4.0,1
+EMP-0038,Diana,Stoica,STR-002,Inventory,Department Lead,2022-06-27,Part-time,6231,4.3,1
+EMP-0039,Bogdan,Gheorghe,STR-003,Customer Service,Customer Advisor,2017-11-26,Full-time,9638,3.5,1
+EMP-0040,Maria,Ionescu,STR-004,Inventory,Sales Associate,2021-03-06,Part-time,5768,3.1,1
+EMP-0041,Ana,Stoica,STR-005,Sales,Cashier,2022-04-24,Full-time,4883,3.7,1
+EMP-0042,Bogdan,Popescu,STR-006,Inventory,Department Lead,2018-03-16,Full-time,8924,4.0,1
+EMP-0043,Ioana,Stoica,STR-007,Sales,Sales Associate,2023-09-11,Part-time,6932,3.9,1
+EMP-0044,Vlad,Radu,STR-008,Inventory,Inventory Specialist,2022-05-18,Full-time,6306,4.5,1
+EMP-0045,Cătălin,Gheorghe,STR-009,Operations,Sales Associate,2017-03-14,Full-time,6962,4.1,1
+EMP-0046,Alexandru,Stoica,STR-010,Inventory,Department Lead,2023-01-27,Full-time,6256,3.6,1
+EMP-0047,Bogdan,Matei,STR-011,Customer Service,Cashier,2022-06-09,Full-time,7757,3.5,1
+EMP-0048,Andrei,Popescu,STR-012,Operations,Sales Associate,2019-02-18,Full-time,8021,4.7,1
+EMP-0049,Ioana,Dinu,STR-013,Sales,Sales Associate,2019-09-27,Full-time,9073,3.9,1
+EMP-0050,Mihai,Stan,STR-014,Operations,Cashier,2020-07-26,Full-time,8888,4.8,1
+EMP-0051,Diana,Radu,STR-015,Inventory,Inventory Specialist,2018-07-22,Part-time,7896,4.5,1
+EMP-0052,Diana,Dumitrescu,STR-016,Inventory,Cashier,2018-08-05,Full-time,6917,3.1,1
+EMP-0053,Cristina,Ilie,STR-017,Sales,Inventory Specialist,2017-06-04,Full-time,5951,4.0,1
+EMP-0054,Oana,Munteanu,STR-018,Management,Cashier,2023-11-02,Full-time,4369,4.0,1
+EMP-0055,Cristina,Dinu,STR-001,Customer Service,Cashier,2023-05-21,Full-time,6585,4.5,1
+EMP-0056,Maria,Radu,STR-002,Management,Inventory Specialist,2023-04-02,Full-time,5354,3.4,1
+EMP-0057,Radu,Munteanu,STR-003,Management,Inventory Specialist,2022-04-21,Full-time,6524,4.0,1
+EMP-0058,Oana,Ionescu,STR-004,Sales,Cashier,2022-06-19,Full-time,4666,3.7,1
+EMP-0059,Bogdan,Dumitrescu,STR-005,Management,Cashier,2020-11-20,Part-time,5127,4.9,1
+EMP-0060,Bogdan,Matei,STR-006,Customer Service,Cashier,2023-11-07,Full-time,9649,5.0,1
+EMP-0061,Ștefan,Ilie,STR-007,Operations,Inventory Specialist,2023-11-03,Full-time,7224,4.0,1
+EMP-0062,Ioana,Dumitrescu,STR-008,Customer Service,Inventory Specialist,2017-06-07,Part-time,5057,3.7,1
+EMP-0063,Laura,Stan,STR-009,Sales,Department Lead,2020-04-23,Part-time,4347,2.9,1
+EMP-0064,Ioana,Radu,STR-010,Management,Inventory Specialist,2021-02-14,Full-time,7967,3.6,1
+EMP-0065,Ioana,Stan,STR-011,Management,Cashier,2021-08-06,Full-time,6284,3.5,1
+EMP-0066,Oana,Stoica,STR-012,Customer Service,Department Lead,2019-10-17,Full-time,6532,2.9,1
+EMP-0067,Ioana,Dinu,STR-013,Sales,Cashier,2019-01-15,Full-time,8862,3.2,1
+EMP-0068,Andrei,Stoica,STR-014,Operations,Department Lead,2019-12-05,Full-time,4963,3.5,1
+EMP-0069,Ioana,Radu,STR-015,Inventory,Sales Associate,2017-01-10,Part-time,8730,2.9,1
+EMP-0070,Andrei,Ilie,STR-016,Inventory,Customer Advisor,2023-06-01,Full-time,5094,4.3,1
+EMP-0071,Vlad,Ilie,STR-017,Customer Service,Sales Associate,2022-11-15,Part-time,5204,3.9,1
+EMP-0072,Mihai,Stan,STR-018,Operations,Department Lead,2023-11-07,Full-time,8415,3.7,1
+EMP-0073,Vlad,Dumitrescu,STR-001,Customer Service,Department Lead,2021-04-13,Full-time,7599,3.4,1
+EMP-0074,Radu,Munteanu,STR-002,Sales,Inventory Specialist,2022-03-03,Full-time,4378,2.8,1
+EMP-0075,Maria,Stan,STR-003,Sales,Sales Associate,2023-11-02,Full-time,9756,3.6,1
+EMP-0076,Andrei,Dinu,STR-004,Management,Department Lead,2023-11-02,Full-time,6402,3.7,1
+EMP-0077,Elena,Ilie,STR-005,Customer Service,Cashier,2023-11-02,Part-time,6759,2.9,1
+EMP-0078,Ștefan,Marin,STR-006,Sales,Cashier,2018-06-21,Full-time,7631,3.1,1
+EMP-0079,Alexandru,Stoica,STR-007,Customer Service,Inventory Specialist,2022-12-18,Full-time,5676,4.0,1
+EMP-0080,Diana,Stoica,STR-008,Customer Service,Inventory Specialist,2017-03-25,Full-time,9600,3.2,1
+EMP-0081,Maria,Ionescu,STR-009,Operations,Department Lead,2023-03-07,Full-time,7226,3.1,1
+EMP-0082,Cătălin,Matei,STR-010,Customer Service,Customer Advisor,2019-01-24,Full-time,4694,3.0,1
+EMP-0083,Oana,Ilie,STR-011,Customer Service,Inventory Specialist,2021-02-08,Part-time,8784,2.8,1
+EMP-0084,Cătălin,Marin,STR-012,Inventory,Cashier,2019-11-16,Full-time,8275,4.0,1
+EMP-0085,Oana,Munteanu,STR-013,Customer Service,Cashier,2020-07-06,Full-time,8338,4.6,1
+EMP-0086,Bogdan,Dumitrescu,STR-014,Operations,Sales Associate,2023-11-05,Full-time,6905,4.3,1
+EMP-0087,Ana,Stan,STR-015,Customer Service,Sales Associate,2021-05-22,Full-time,6112,4.5,1
+EMP-0088,Cristina,Ionescu,STR-016,Customer Service,Cashier,2021-04-19,Full-time,5400,3.0,1
+EMP-0089,Radu,Dumitrescu,STR-017,Sales,Customer Advisor,2023-11-02,Full-time,6141,3.3,1
+EMP-0090,Cătălin,Munteanu,STR-018,Inventory,Inventory Specialist,2023-11-04,Full-time,7573,4.1,1
+EMP-0091,Ana,Popescu,STR-001,Inventory,Customer Advisor,2017-05-23,Full-time,8643,4.5,1
+EMP-0092,Cătălin,Munteanu,STR-002,Customer Service,Inventory Specialist,2023-11-03,Full-time,6593,4.9,1
+EMP-0093,Elena,Stoica,STR-003,Sales,Department Lead,2020-06-25,Full-time,5903,4.2,1
+EMP-0094,Alexandru,Stoica,STR-004,Sales,Sales Associate,2019-08-22,Full-time,6360,3.0,1
+EMP-0095,Maria,Ilie,STR-005,Operations,Sales Associate,2021-07-26,Full-time,7206,4.4,1
+EMP-0096,Ana,Ionescu,STR-006,Sales,Sales Associate,2023-08-28,Full-time,6076,3.5,1
+EMP-0097,Cătălin,Dumitrescu,STR-007,Management,Inventory Specialist,2023-12-24,Full-time,5396,3.7,1
+EMP-0098,Oana,Matei,STR-008,Management,Department Lead,2022-06-15,Full-time,7424,3.2,1
+EMP-0099,Ioana,Ionescu,STR-009,Operations,Sales Associate,2018-04-19,Full-time,7038,3.1,1
+EMP-0100,Ana,Matei,STR-010,Operations,Cashier,2023-11-02,Part-time,4362,3.6,1
+EMP-0101,Alexandru,Stoica,STR-011,Customer Service,Department Lead,2020-10-11,Part-time,5379,3.2,1
+EMP-0102,Andrei,Marin,STR-012,Sales,Cashier,2021-04-09,Full-time,6290,2.9,1
+EMP-0103,Ștefan,Radu,STR-013,Operations,Inventory Specialist,2023-04-15,Full-time,9000,4.6,1
+EMP-0104,Radu,Dumitrescu,STR-014,Inventory,Cashier,2020-10-06,Full-time,5844,3.0,1
+EMP-0105,Elena,Ilie,STR-015,Sales,Cashier,2017-10-15,Full-time,9089,5.0,1
+EMP-0106,Mihai,Ionescu,STR-016,Customer Service,Customer Advisor,2023-11-03,Full-time,4627,3.3,1
+EMP-0107,Ștefan,Gheorghe,STR-017,Sales,Sales Associate,2017-10-11,Full-time,7491,3.8,1
+EMP-0108,Mihai,Ilie,STR-018,Management,Department Lead,2020-12-03,Part-time,4363,4.0,1
+EMP-0109,Diana,Ionescu,STR-001,Customer Service,Cashier,2019-10-06,Full-time,7240,3.7,1
+EMP-0110,Laura,Ilie,STR-002,Sales,Inventory Specialist,2022-02-06,Full-time,6386,5.0,1
+EMP-0111,Bogdan,Stoica,STR-003,Management,Sales Associate,2019-08-23,Part-time,4441,4.6,1
+EMP-0112,Diana,Stoica,STR-004,Operations,Sales Associate,2023-11-12,Full-time,6872,4.1,1
+EMP-0113,Bogdan,Ionescu,STR-005,Inventory,Customer Advisor,2023-11-03,Full-time,4252,3.9,1
+EMP-0114,Alexandru,Popescu,STR-006,Customer Service,Inventory Specialist,2023-11-03,Full-time,7387,4.4,1
+EMP-0115,Laura,Popescu,STR-007,Customer Service,Cashier,2023-10-19,Full-time,6278,3.7,1
+EMP-0116,Elena,Popescu,STR-008,Management,Department Lead,2018-04-17,Full-time,7830,4.4,1
+EMP-0117,Bogdan,Munteanu,STR-009,Management,Department Lead,2017-08-16,Full-time,9798,3.8,1
+EMP-0118,Ștefan,Popescu,STR-010,Management,Department Lead,2018-06-19,Full-time,8314,3.7,1
+EMP-0119,Ștefan,Ilie,STR-011,Operations,Department Lead,2023-11-03,Full-time,4570,3.3,1
+EMP-0120,Andrei,Gheorghe,STR-012,Customer Service,Cashier,2021-09-07,Full-time,8817,3.4,1
+EMP-0121,Ștefan,Stoica,STR-013,Management,Inventory Specialist,2020-12-12,Full-time,8910,4.5,1
+EMP-0122,Vlad,Dumitrescu,STR-014,Management,Sales Associate,2021-02-13,Full-time,6595,3.0,1
+EMP-0123,Cristina,Ilie,STR-015,Inventory,Inventory Specialist,2017-12-11,Full-time,7523,3.5,1
+EMP-0124,Vlad,Dumitrescu,STR-016,Inventory,Customer Advisor,2023-11-12,Full-time,8564,5.0,1
+EMP-0125,Cătălin,Stan,STR-017,Sales,Customer Advisor,2019-12-20,Full-time,7672,2.9,1
+EMP-0126,Cristina,Munteanu,STR-018,Management,Inventory Specialist,2022-04-20,Full-time,4824,3.7,1
+EMP-0127,Vlad,Radu,STR-001,Inventory,Inventory Specialist,2019-03-20,Full-time,8256,4.5,1
+EMP-0128,Radu,Stan,STR-002,Customer Service,Cashier,2023-11-02,Part-time,4521,3.2,1
+EMP-0129,Laura,Dumitrescu,STR-003,Management,Sales Associate,2022-04-18,Full-time,5898,4.3,1
+EMP-0130,Ștefan,Matei,STR-004,Sales,Customer Advisor,2020-08-20,Full-time,9075,4.2,1
+EMP-0131,Cătălin,Ilie,STR-005,Customer Service,Inventory Specialist,2019-03-04,Full-time,6759,3.3,1
+EMP-0132,Andrei,Gheorghe,STR-006,Inventory,Sales Associate,2022-06-01,Full-time,4507,4.7,1
+EMP-0133,Alexandru,Dinu,STR-007,Customer Service,Sales Associate,2018-12-04,Full-time,7705,3.9,1
+EMP-0134,Radu,Marin,STR-008,Operations,Inventory Specialist,2017-06-02,Full-time,5297,3.4,1
+EMP-0135,Radu,Ilie,STR-009,Operations,Customer Advisor,2017-08-16,Full-time,8065,2.9,1
+EMP-0136,Ioana,Matei,STR-010,Operations,Customer Advisor,2023-11-04,Full-time,8386,4.6,1
+EMP-0137,Radu,Ionescu,STR-011,Operations,Customer Advisor,2022-08-03,Full-time,7228,4.4,1
+EMP-0138,Ștefan,Radu,STR-012,Sales,Customer Advisor,2017-07-20,Full-time,5437,4.7,1
+EMP-0139,Elena,Matei,STR-013,Sales,Sales Associate,2023-11-02,Full-time,9384,4.8,1
+EMP-0140,Ana,Marin,STR-014,Sales,Department Lead,2022-06-09,Full-time,9627,3.0,1
+EMP-0141,Andrei,Stan,STR-015,Sales,Inventory Specialist,2020-12-11,Part-time,9487,3.0,1
+EMP-0142,Ștefan,Dumitrescu,STR-016,Sales,Inventory Specialist,2018-10-09,Full-time,6188,4.3,1
+EMP-0143,Ioana,Ionescu,STR-017,Inventory,Sales Associate,2019-10-11,Full-time,5814,3.6,1
+EMP-0144,Laura,Dinu,STR-018,Customer Service,Customer Advisor,2021-04-23,Full-time,4377,4.6,1

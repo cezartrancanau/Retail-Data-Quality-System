@@ -1,0 +1,11 @@
+﻿error_code,error_name,dimension,severity,remediation
+DQ001,Missing required value,Completeness,High,Populate from trusted source
+DQ002,Duplicate business key,Uniqueness,High,Retain canonical record and merge
+DQ003,Invalid reference key,Validity,Critical,Map to approved reference value
+DQ004,Value outside allowed range,Validity,High,Review source and correct value
+DQ005,Invalid date sequence,Consistency,High,Correct event chronology
+DQ006,Suspicious price or discount,Accuracy,Medium,Validate against commercial terms
+DQ007,Invalid email format,Validity,Low,Standardize or request correction
+DQ008,Stale master data,Timeliness,Medium,Refresh master record
+DQ009,Broken referential integrity,Integrity,Critical,Restore or remap parent key
+DQ010,Reconciliation variance,Consistency,High,Recalculate and investigate variance

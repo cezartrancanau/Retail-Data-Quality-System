@@ -1,0 +1,6 @@
+﻿payment_method_id,payment_method,payment_group,active_flag,fee_rate
+PM-01,Card,Digital,1,0.009
+PM-02,Cash,Cash,1,0
+PM-03,Mobile Wallet,Digital,1,0.012
+PM-04,Bank Transfer,Digital,1,0.004
+PM-05,Gift Card,Voucher,1,0.006

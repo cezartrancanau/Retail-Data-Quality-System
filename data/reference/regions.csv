@@ -1,0 +1,9 @@
+﻿region_id,region_name,macro_region,iso_code,population
+REG-01,Bucharest-Ilfov,South,RO-BI,2400000
+REG-02,Central,Central,RO-C,2340000
+REG-03,North-East,North-East,RO-NE,3210000
+REG-04,North-West,North-West,RO-NV,2600000
+REG-05,South-East,South-East,RO-SE,2470000
+REG-06,South-Muntenia,South,RO-SM,2860000
+REG-07,South-West Oltenia,South-West,RO-SV,1870000
+REG-08,West,West,RO-V,1660000

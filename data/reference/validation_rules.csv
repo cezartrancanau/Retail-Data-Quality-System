@@ -1,0 +1,21 @@
+﻿rule_id,table_name,column_name,rule_type,rule_parameter,error_code,severity,active_flag
+VR-001,transactions,transaction_id,NOT_BLANK,,DQ001,Critical,1
+VR-002,transactions,transaction_id,UNIQUE,,DQ002,High,1
+VR-003,transactions,product_id,FK_EXISTS,products.product_id,DQ009,Critical,1
+VR-004,transactions,store_id,FK_EXISTS,stores.store_id,DQ009,Critical,1
+VR-005,transactions,quantity,BETWEEN,1|25,DQ004,High,1
+VR-006,transactions,unit_price,GREATER_THAN,0,DQ004,High,1
+VR-007,transactions,discount_pct,BETWEEN,0|0.60,DQ006,Medium,1
+VR-008,transactions,payment_method_id,FK_EXISTS,payment_methods.payment_method_id,DQ003,High,1
+VR-009,transactions,channel_id,FK_EXISTS,sales_channels.channel_id,DQ003,High,1
+VR-010,customers,email,EMAIL_FORMAT,^[^@ ]+@[^@ ]+\.[^@ ]+$,DQ007,Low,1
+VR-011,customers,region_id,FK_EXISTS,regions.region_id,DQ003,High,1
+VR-012,products,category_id,FK_EXISTS,categories.category_id,DQ003,High,1
+VR-013,products,unit_price,GREATER_THAN,0,DQ004,High,1
+VR-014,inventory,closing_stock,GREATER_OR_EQUAL,0,DQ004,High,1
+VR-015,inventory,reorder_level,GREATER_OR_EQUAL,0,DQ004,Medium,1
+VR-016,employees,hire_date,LESS_OR_EQUAL,2025-12-31,DQ005,High,1
+VR-017,suppliers,last_review_date,RECENCY_DAYS,365,DQ008,Medium,1
+VR-018,transactions,net_sales,RECONCILE,quantity*unit_price*(1-discount_pct),DQ010,High,1
+VR-019,transactions,transaction_date,BETWEEN_DATE,2024-01-01|2025-12-31,DQ005,High,1
+VR-020,targets,sales_target,GREATER_THAN,0,DQ004,High,1

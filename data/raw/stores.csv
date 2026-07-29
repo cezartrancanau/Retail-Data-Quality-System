@@ -1,0 +1,19 @@
+﻿store_id,store_name,city,region_id,store_format,opening_date,floor_area_sqm,manager_employee_id,status
+STR-001,Hypermarket București 1,București,REG-01,Hypermarket,2015-01-01,5500,EMP-0001,Active
+STR-002,Hypermarket Otopeni 2,Otopeni,REG-01,Hypermarket,2016-04-08,5610,EMP-0002,Active
+STR-003,Hypermarket Brașov 3,Brașov,REG-02,Hypermarket,2017-07-15,5720,EMP-0003,Active
+STR-004,Hypermarket Sibiu 4,Sibiu,REG-02,Hypermarket,2018-10-22,5830,EMP-0004,Active
+STR-005,Hypermarket Iași 5,Iași,REG-03,Hypermarket,2019-01-04,5940,EMP-0005,Active
+STR-006,Supermarket Bacău 6,Bacău,REG-03,Supermarket,2020-04-11,1875,EMP-0006,Active
+STR-007,Supermarket Cluj-Napoca 7,Cluj-Napoca,REG-04,Supermarket,2021-07-18,1930,EMP-0007,Active
+STR-008,Supermarket Oradea 8,Oradea,REG-04,Supermarket,2022-10-25,1985,EMP-0008,Active
+STR-009,Supermarket Constanța 9,Constanța,REG-05,Supermarket,2015-01-07,2040,EMP-0009,Active
+STR-010,Supermarket Galați 10,Galați,REG-05,Supermarket,2016-04-14,2095,EMP-0010,Active
+STR-011,Supermarket Ploiești 11,Ploiești,REG-06,Supermarket,2017-07-21,2150,EMP-0011,Active
+STR-012,Supermarket Pitești 12,Pitești,REG-06,Supermarket,2018-10-03,2205,EMP-0012,Active
+STR-013,Supermarket Craiova 13,Craiova,REG-07,Supermarket,2019-01-10,2260,EMP-0013,Active
+STR-014,Supermarket Drobeta-Turnu Severin 14,Drobeta-Turnu Severin,REG-07,Supermarket,2020-04-17,2315,EMP-0014,Active
+STR-015,Express Timișoara 15,Timișoara,REG-08,Express,2021-07-24,700,EMP-0015,Active
+STR-016,Express Arad 16,Arad,REG-08,Express,2022-10-06,720,EMP-0016,Active
+STR-017,Express București 17,București,REG-01,Express,2015-01-13,740,EMP-0017,Active
+STR-018,Express Otopeni 18,Otopeni,REG-01,Express,2016-04-20,760,EMP-0018,Active
